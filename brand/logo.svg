@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" role="img" aria-labelledby="title">
+  <title>[TÊN SẢN PHẨM]</title>
+  <rect width="48" height="48" rx="12" fill="#0B2545"/>
+  <path d="M14 24h20M24 14v20" stroke="#F05A28" stroke-width="4" stroke-linecap="round"/>
+  <text x="60" y="31" fill="#111111" font-family="Arial, sans-serif" font-size="22" font-weight="700">[TÊN SẢN PHẨM]</text>
+</svg>
