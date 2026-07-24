@@ -1,107 +1,80 @@
-# Brand kit — Website chatbot order F&B
+# Brand Kit — [TÊN SẢN PHẨM]
 
-Tài liệu này gom 6 yếu tố nhận diện để thống nhất nội dung, UI và giọng thương hiệu cho dự án chatbot order F&B.
+## 1. Định vị thương hiệu
 
-## 1. Định vị
+**[TÊN SẢN PHẨM] là lớp vận hành cho quán F&B từ 1–10 chi nhánh, kết nối đơn hàng, bếp, thanh toán, đối soát, kho và giá vốn để chủ quán nhìn rõ doanh thu, dòng tiền và phần lợi nhuận còn lại.**
 
-**Một câu định vị:** Chatbot Telegram cho quán F&B giúp nhận order, ghép chuyển khoản và đối soát nhanh hơn, giảm thao tác thủ công tại quán.
+**Big Idea:** Mọi thứ phải khớp.
 
-**Tagline đề xuất:** Giảm việc tay. Tăng độ chắc.
+**Lời hứa thương hiệu:** Một đơn chỉ xong khi tiền, món và số liệu cùng khớp.
 
-**Khác biệt cốt lõi:** Không chỉ nhận đơn, mà còn chuẩn hóa luồng order và thanh toán để chủ quán nhìn được tình trạng dòng tiền rõ ràng hơn.
+**Tagline:** Khớp đơn. Rõ tiền. Thấy lãi.
 
 ## 2. Bảng màu
 
-| Vai trò | Màu | Hex | Cách dùng |
-|---|---|---|---|
-| Màu chính | Cam năng lượng | `#FF5A1F` | CTA, nhấn tiêu đề, trạng thái quan trọng |
-| Màu phụ | Đen than | `#1C1C1C` | Nền đặc biệt, tiêu đề nổi bật, khối nhấn |
-| Nền | Trắng ngà | `#F7F5F2` | Nền trang, card, vùng nội dung chính |
-| Chữ chính | Xám đậm | `#2A2A2A` | Nội dung thân bài, mô tả |
-| Chữ phụ | Xám trung tính | `#6E6E6E` | Ghi chú, caption, label |
-| Viền / chia lớp | Beige nhạt | `#E7E0D8` | Border, divider, card outline |
+Hệ màu cân bằng giữa nền ấm của F&B và độ kỷ luật cần có trong vận hành, tài chính. Dùng màu trạng thái có nhãn hoặc biểu tượng đi kèm; không chỉ dựa vào màu để truyền đạt ý nghĩa.
 
-**Quy tắc dùng màu:** cam chỉ xuất hiện như điểm nhấn; nền giữ sáng và thoáng; chỉ dùng nền tối cho các khối cần tạo tương phản mạnh.
+| Màu | Hex | Vai trò sử dụng |
+| --- | --- | --- |
+| Warm Ivory | `#F7F4EE` | Nền chính cho website, tạo cảm giác ấm và thoáng. |
+| Ink | `#111111` | Chữ chính, số liệu quan trọng, độ tương phản cao. |
+| Navy | `#0B2545` | Nền đậm, điều hướng, tiêu đề và điểm tựa tin cậy. |
+| Operating Orange | `#F05A28` | CTA chính, hành động cần thúc đẩy, điểm nhấn thương hiệu. |
+| Ledger Green | `#1E6B4F` | **Đã khớp**: đối soát hoàn tất, trạng thái tích cực. |
+| Queue Amber | `#D79A00` | **Đang chờ**: cần thời gian hoặc xác nhận tiếp theo. |
+| Exception Red | `#B42318` | **Ngoại lệ/cần xử lý**: chênh lệch, giao dịch chưa gắn đơn. |
+| Stone | `#DED8CF` | Viền, nền phụ, vùng dữ liệu trung tính. |
+
+Quy ước dashboard: xanh = đã khớp; amber = đang chờ; đỏ = cần xử lý. Orange chỉ dùng cho hành động, không dùng thay màu cảnh báo.
 
 ## 3. Typography
 
-**Cặp font đề xuất:**
+**Heading: Be Vietnam Pro.** Rõ ràng, hiện đại, có cá tính vừa đủ và hỗ trợ tiếng Việt tốt. Dùng `600–700` cho tiêu đề.
 
-- Heading: **Be Vietnam Pro Bold / ExtraBold**
-- Body: **Be Vietnam Pro Regular / Medium**
+**Body & dashboard: Inter.** Rộng rãi, dễ quét nhanh khi đọc bảng biểu và số liệu; dùng `400–500` cho nội dung, `600` cho nhãn và số liệu cần chú ý. Cả hai font đều hỗ trợ tiếng Việt tốt. Dùng line-height thoáng: heading `1.15–1.25`, body `1.5–1.6`.
 
-**Thang cỡ chữ đề xuất:**
+| Cấp độ | Desktop | Mobile | Gợi ý sử dụng |
+| --- | ---: | ---: | --- |
+| H1 | 52 px / 64 px | 36 px / 44 px | Lời hứa và tiêu đề trang |
+| H2 | 36 px / 44 px | 28 px / 36 px | Nhóm nội dung lớn |
+| H3 | 24 px / 32 px | 20 px / 28 px | Card, tính năng, tiểu mục |
+| Body | 16 px / 26 px | 16 px / 25 px | Nội dung chính |
+| Caption | 13 px / 18 px | 12 px / 17 px | Ghi chú, metadata |
+| Số liệu dashboard | 28 px / 34 px | 24 px / 30 px | Doanh thu, lợi nhuận, chênh lệch |
 
-- H1: 56-64px, đậm, ngắn, ưu tiên nhịp thở rộng
-- H2: 36-40px
-- H3: 24-28px
-- Body: 16-18px
-- Caption / note: 13-14px
-
-**Nguyên tắc chữ:** tiêu đề cần chắc, gọn, dễ lướt; nội dung thân bài không dài dòng; ưu tiên câu ngắn hơn câu giải thích.
+Ưu tiên số dạng tabular (`font-variant-numeric: tabular-nums`) trong bảng và dashboard để các cột tiền dễ đối chiếu.
 
 ## 4. Tone giọng
 
-**5 tính từ:** rõ ràng, thực tế, tin cậy, gọn, bình tĩnh.
+**Chắc chắn · Rõ ràng · Điềm tĩnh · Thực tế · Minh bạch**
 
-**Cách nói đúng:**
+| Nên | Không nên |
+| --- | --- |
+| Nói kết quả trước: “Biết giao dịch nào đã về và đang chờ.” | Mở đầu bằng jargon: “Tối ưu hoá workflow đa tầng.” |
+| Gọi đúng tình huống quán: “Đơn hoàn tất nhưng tiền chưa thấy về.” | Nói chung chung: “Nâng tầm vận hành.” |
+| Nêu bước xử lý cụ thể: “Mở giao dịch để đối chiếu với mã đơn.” | Hứa tuyệt đối: “Không còn thất thoát.” |
 
-- Nói thẳng vào lợi ích vận hành: giảm thao tác, dễ đối soát, rõ dữ liệu.
-- Dùng ngôn ngữ đời thường của chủ quán: đơn, ca làm, ảnh biên lai, chuyển khoản, chốt cuối ngày.
-- Ưu tiên câu ngắn, có động từ mạnh.
-
-**Cách nói tránh:**
-
-- Không phóng đại kiểu “tự động hoàn toàn” hoặc “không cần kiểm tra lại”.
-- Không dùng thuật ngữ kỹ thuật nếu không cần thiết.
-- Không hứa hẹn mơ hồ về pháp lý hay thuế.
-
-**Câu mẫu:**
-
-- Nhận order nhanh hơn, đỡ bỏ sót thao tác.
-- Ảnh biên lai và giao dịch được ghép về đúng đơn.
-- Chủ quán xem tình hình cuối ca rõ hơn, ít phải lục lại tin nhắn.
+Viết như người đang cùng chủ quán kiểm tra ca cuối ngày: ngắn, có căn cứ, chỉ ra việc cần nhìn và việc cần làm. Tránh khẩu hiệu rỗng, giọng quá kỹ thuật hoặc quá hô hào.
 
 ## 5. Messaging pillars
 
-**Trụ 1: Giảm thao tác thủ công**
+### 1. Đơn, món và tiền cùng khớp
 
-- Tập trung vào nhận order, ghép thanh toán, và giảm bước nhập lại dữ liệu.
-- Mỗi điểm chạm đều phải trả lời: bớt việc gì cho quán?
+- **Insight/nỗi đau:** Quán đông đơn nhưng từng khâu rời rạc; món đã ra, đơn đã đóng, còn tiền và số liệu có thể chưa đi cùng nhau.
+- **Thông điệp chính:** Một đơn không chỉ là một lần bán. Đó là một luồng cần khớp từ món, thanh toán đến số liệu.
+- **Cơ chế chứng minh:** Mã đơn xuyên suốt kết nối order, bếp, thanh toán, đối soát SePay và báo cáo.
+- **Lợi ích cuối cùng:** Chủ quán kiểm tra được đơn đang ở đâu, bớt phải ghép nối thông tin giữa nhiều nơi.
 
-**Trụ 2: Đối soát rõ ràng hơn**
+### 2. Doanh thu có dấu vết
 
-- Nhấn vào ảnh biên lai, mã đơn, lịch sử thao tác và dashboard.
-- Thông điệp luôn xoay quanh việc nhìn ra tình trạng giao dịch nhanh hơn.
+- **Insight/nỗi đau:** Số doanh thu trên hệ thống và tiền thực nhận có thể không khớp; khi cần tìm nguyên nhân, giao dịch khó truy về đúng đơn.
+- **Thông điệp chính:** Mỗi khoản tiền cần có đường đi rõ ràng về đúng đơn hàng.
+- **Cơ chế chứng minh:** Đối soát giao dịch SePay theo mã đơn, hiển thị trạng thái đã khớp, đang chờ hoặc ngoại lệ cần xử lý.
+- **Lợi ích cuối cùng:** Chủ quán biết khoản nào đã ghi nhận, khoản nào cần kiểm tra và xử lý theo thứ tự.
 
-**Trụ 3: Dễ triển khai, dễ tin**
+### 3. Nhìn được phần thực sự còn lại
 
-- Giải thích bằng quy trình 4 bước, demo minh họa và phần an toàn minh bạch.
-- Giảm cảm giác “hệ thống mới phức tạp” bằng cách cho xem luồng sử dụng cụ thể.
-
-## 6. Logo & assets
-
-**Logo:** dùng wordmark đơn giản, rõ tên dự án, ưu tiên cảm giác chắc chắn hơn là cầu kỳ.
-
-**Biến thể cần có:**
-
-- Logo chính trên nền sáng
-- Logo đảo màu trên nền tối
-- Biểu tượng rút gọn cho favicon và avatar nhỏ
-
-**Quy tắc khoảng trống:** giữ khoảng trống tối thiểu quanh logo bằng chiều cao của một chữ cái trong logo để không bị bí.
-
-**Không được làm:**
-
-- Không bóp méo logo.
-- Không đổi màu tùy tiện ngoài bảng màu đã chốt.
-- Không đặt logo lên nền quá nhiều chi tiết làm giảm khả năng nhận diện.
-
-**Asset ưu tiên cho trang:** icon Telegram, ảnh biên lai minh họa, QR/mã đơn, mockup dashboard, trạng thái giao dịch thành công / chờ xử lý.
-
-## Quy tắc thống nhất khi triển khai
-
-- Mỗi section chỉ giữ một ý chính, một CTA chính.
-- Cam là màu kích hoạt, đen than là màu tạo điểm nhấn, nền sáng là mặc định.
-- Tất cả ảnh minh họa phải gắn nhãn **“Giao diện minh họa”** hoặc **“Quy trình dự kiến”**.
-- Từ hero đến FAQ phải cùng một giọng: thực tế, rõ ràng, không hứa quá đà.
+- **Insight/nỗi đau:** Doanh thu cao chưa nói lên quán có lãi; biến động kho, giá vốn và chi phí làm chủ quán khó thấy phần còn lại.
+- **Thông điệp chính:** Từ từng đơn hàng, nhìn tiếp đến giá vốn và lợi nhuận để biết điều gì thực sự ở lại với quán.
+- **Cơ chế chứng minh:** Dữ liệu đơn hàng đi cùng kho, giá vốn, doanh thu và báo cáo lợi nhuận trong một luồng vận hành.
+- **Lợi ích cuối cùng:** Chủ quán có cơ sở để theo dõi hiệu quả món bán và đưa ra quyết định bình tĩnh hơn cuối ngày.
