@@ -1,0 +1,4 @@
+interface:
+  display_name: "F&B Order Landing"
+  short_description: "Build and maintain the branded F&B landing page"
+  default_prompt: "Use $fnb-order-landing to update the F&B order landing page while preserving its brand, sitemap, conversion flow, and content safeguards."
